@@ -1,0 +1,67 @@
+{
+  "manifest_description": {
+    "message": "Un panorama des favoris se trouvant dans les dossiers de votre choix."
+  },
+  "top_sites": {
+    "message": "Top sites"
+  },
+  "empty_list_message": {
+    "message": "Aucune favori à afficher, <a href=\"$1\">veuillez ajouter des dossiers</a>."
+  },
+  "all_bookmarks": {
+    "message": "Tous les favoris"
+  },
+  "preferences": {
+    "message": "Préférences"
+  },
+  "night_mode": {
+    "message": "Mode nuit"
+  },
+  "toogle_night_mode": {
+    "message": "Basculer le mode nuit"
+  },
+  "pref_top_sites_help": {
+    "message": "Sélectionnez des dossiers de favoris à afficher dans la section Top sites."
+  },
+  "pref_clear_icons": {
+    "message": "Effacer le cache des icones"
+  },
+  "pref_clear_icons_message": {
+    "message": "Toutes les icônes ont été effacées."
+  }
+,
+  "disable_hover_anim": { "message": "D\u00E9sactiver l'animation au survol" },
+  "theme_style": { "message": "Couleurs et arri\u00E8re-plan" },
+  "theme_classic": { "message": "Classique" },
+  "theme_glass": { "message": "Moderne (verre)" },
+  "theme_oled": { "message": "Contraste \u00E9lev\u00E9" },
+  "nav_style": { "message": "Style de la barre sup\u00E9rieure" },
+  "nav_classic": { "message": "Barre classique" },
+  "nav_transparent": { "message": "Transparente" },
+  "nav_autohide": { "message": "Masqu\u00E9e (au survol)" },
+  "card_layout": { "message": "Disposition ic\u00F4ne et texte" },
+  "layout_horizontal": { "message": "Horizontale" },
+  "layout_vertical": { "message": "Verticale (ic\u00F4ne en haut)" },
+  "card_gap": { "message": "Espacement des tuiles" },
+  "gap_compact": { "message": "Compact" },
+  "gap_normal": { "message": "Standard" },
+  "gap_wide": { "message": "Large" }
+,
+  "tab_appearance": { "message": "Apparence et disposition" },
+  "tab_folders": { "message": "Dossiers de favoris" },
+  "tab_general": { "message": "G\u00E9n\u00E9ral et langue" },
+  "back_home": { "message": "\u2190 Retour aux favoris" },
+  "shape_round": { "message": "Arrondies" },
+  "shape_rect": { "message": "Rectangulaires" },
+  "theme_auto": { "message": "Auto (Navigateur)" },
+  "theme_light": { "message": "Clair" },
+  "theme_dark": { "message": "Sombre" },
+  "live_preview": { "message": "Aper\u00E7u en direct" },
+  "sample_site": { "message": "Site d'exemple" },
+  "author_cont": { "message": "Auteur / Continuation" },
+  "project_cont": { "message": "Continuation du projet :" }
+,
+  "version_lbl": { "message": "Version" },
+  "orig_author": { "message": "Auteur :" },
+  "trans_author": { "message": "Continuation, modifications et traduction :" }
+}

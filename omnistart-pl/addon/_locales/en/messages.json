@@ -1,0 +1,67 @@
+{
+  "manifest_description": {
+    "message": "An eye catching overview of your bookmarks from folders of your choice."
+  },
+  "top_sites": {
+    "message": "Top Sites"
+  },
+  "empty_list_message": {
+    "message": "Nothing to show, <a href=\"$1\">add folders now</a>."
+  },
+  "all_bookmarks": {
+    "message": "All Bookmarks"
+  },
+  "preferences": {
+    "message": "Preferences"
+  },
+  "night_mode": {
+    "message": "Night Mode"
+  },
+  "toogle_night_mode": {
+    "message": "Toggle night mode"
+  },
+  "pref_top_sites_help": {
+    "message": "Select bookmark folders to display in Top Sites section."
+  },
+  "pref_clear_icons": {
+    "message": "Clear icon cache"
+  },
+  "pref_clear_icons_message": {
+    "message": "All icons removed!"
+  }
+,
+  "disable_hover_anim": { "message": "Disable smooth hover animation" },
+  "theme_style": { "message": "Color & Background" },
+  "theme_classic": { "message": "Classic" },
+  "theme_glass": { "message": "Modern (Glass)" },
+  "theme_oled": { "message": "High Contrast" },
+  "nav_style": { "message": "Top Bar Style" },
+  "nav_classic": { "message": "Classic Bar" },
+  "nav_transparent": { "message": "Transparent" },
+  "nav_autohide": { "message": "Auto-hide (on hover)" },
+  "card_layout": { "message": "Icon & Text Layout" },
+  "layout_horizontal": { "message": "Horizontal" },
+  "layout_vertical": { "message": "Vertical (icon on top)" },
+  "card_gap": { "message": "Tile Spacing" },
+  "gap_compact": { "message": "Compact" },
+  "gap_normal": { "message": "Standard" },
+  "gap_wide": { "message": "Wide" }
+,
+  "tab_appearance": { "message": "Appearance & Layout" },
+  "tab_folders": { "message": "Bookmark Folders" },
+  "tab_general": { "message": "General & Language" },
+  "back_home": { "message": "\u2190 Back to bookmarks" },
+  "shape_round": { "message": "Rounded" },
+  "shape_rect": { "message": "Rectangular" },
+  "theme_auto": { "message": "Auto (Browser)" },
+  "theme_light": { "message": "Light" },
+  "theme_dark": { "message": "Dark" },
+  "live_preview": { "message": "Live Preview" },
+  "sample_site": { "message": "Sample website" },
+  "author_cont": { "message": "Author / Continuation" },
+  "project_cont": { "message": "Project continuation:" }
+,
+  "version_lbl": { "message": "Version" },
+  "orig_author": { "message": "Author:" },
+  "trans_author": { "message": "Continuation, changes & translation:" }
+}
